@@ -31,7 +31,7 @@
 waystation_shroud_communion = {
 	icon = "GFX_em_shroudwalker_icon"
 	section = "SCIENCE_STARBASE_SECTION"
-	construction_days = 180
+	construction_days = @waystation_build_time_180
 	starbase_type = waystation
 	category = sm_enclave_cat
 
@@ -61,10 +61,10 @@ waystation_shroud_communion = {
 	resources = {
 		category = starbase_waystations_modules
 		cost = {
-			alloys = 100
+			alloys = @waystation_cost_alloys_100
 		}
 		upkeep = {
-			trade = 2
+			trade = @waystation_upkeep_trade_2
 		}
 	}
 
@@ -197,7 +197,7 @@ waystation_shroud_communion = {
 waystation_warden_monitoring_post = {
 	icon = "GFX_em_mindwarden_icon"
 	section = "SCIENCE_STARBASE_SECTION"
-	construction_days = 180
+	construction_days = @waystation_build_time_180
 	starbase_type = waystation
 	category = sm_enclave_cat
 
@@ -231,10 +231,10 @@ waystation_warden_monitoring_post = {
 	resources = {
 		category = starbase_waystations_modules
 		cost = {
-			alloys = 100
+			alloys = @waystation_cost_alloys_100
 		}
 		upkeep = {
-			trade = 2
+			trade = @waystation_upkeep_trade_2
 		}
 	}
 
@@ -252,10 +252,7 @@ waystation_warden_monitoring_post = {
 	triggered_station_modifier = {
 		potential = {
 			owner? = {
-				NOR = {
-					has_ethic = ethic_militarist
-					has_ethic = ethic_fanatic_militarist
-				}
+				is_militarist = no
 			}
 		}
 		starbase_collected_system_physics_research_add = 5
@@ -266,8 +263,7 @@ waystation_warden_monitoring_post = {
 		potential = {
 			owner? = {
 				OR = {
-					has_ethic = ethic_militarist
-					has_ethic = ethic_fanatic_militarist
+					is_militarist = yes
 					has_valid_civic = civic_barbaric_despoilers
 					has_valid_civic = civic_void_reavers
 				}
@@ -280,8 +276,7 @@ waystation_warden_monitoring_post = {
 		potential = {
 			owner? = {
 				OR = {
-					has_ethic = ethic_militarist
-					has_ethic = ethic_fanatic_militarist
+					is_militarist = yes
 					has_valid_civic = civic_barbaric_despoilers
 					has_valid_civic = civic_void_reavers
 				}
@@ -354,10 +349,7 @@ waystation_warden_monitoring_post = {
 		modifier = {
 			factor = 2
 			owner? = {
-				OR = {
-					has_ethic = ethic_militarist
-					has_ethic = ethic_fanatic_militarist
-				}
+				is_militarist = yes
 			}
 		}
 		modifier = {
@@ -388,7 +380,7 @@ waystation_warden_monitoring_post = {
 waystation_xuracorp_gas_cache = {
 	icon = "GFX_em_xuracorp_icon"
 	section = "SCIENCE_STARBASE_SECTION"
-	construction_days = 180
+	construction_days = @waystation_build_time_180
 	starbase_type = waystation
 	category = sm_enclave_cat
 
@@ -418,10 +410,10 @@ waystation_xuracorp_gas_cache = {
 	resources = {
 		category = starbase_waystations_modules
 		cost = {
-			alloys = 100
+			alloys = @waystation_cost_alloys_100
 		}
 		upkeep = {
-			trade = 2
+			trade = @waystation_upkeep_trade_2
 		}
 	}
 
@@ -492,7 +484,7 @@ waystation_xuracorp_gas_cache = {
 waystation_riggan_mote_depot = {
 	icon = "GFX_em_riggan_icon"
 	section = "SCIENCE_STARBASE_SECTION"
-	construction_days = 180
+	construction_days = @waystation_build_time_180
 	starbase_type = waystation
 	category = sm_enclave_cat
 
@@ -522,10 +514,10 @@ waystation_riggan_mote_depot = {
 	resources = {
 		category = starbase_waystations_modules
 		cost = {
-			alloys = 100
+			alloys = @waystation_cost_alloys_100
 		}
 		upkeep = {
-			trade = 2
+			trade = @waystation_upkeep_trade_2
 		}
 	}
 
@@ -597,7 +589,7 @@ waystation_riggan_mote_depot = {
 waystation_muutagan_crystal_exchange = {
 	icon = "GFX_em_muutagan_icon"
 	section = "SCIENCE_STARBASE_SECTION"
-	construction_days = 180
+	construction_days = @waystation_build_time_180
 	starbase_type = waystation
 	category = sm_enclave_cat
 
@@ -627,10 +619,10 @@ waystation_muutagan_crystal_exchange = {
 	resources = {
 		category = starbase_waystations_modules
 		cost = {
-			alloys = 100
+			alloys = @waystation_cost_alloys_100
 		}
 		upkeep = {
-			trade = 2
+			trade = @waystation_upkeep_trade_2
 		}
 	}
 

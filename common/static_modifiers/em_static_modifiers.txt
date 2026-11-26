@@ -11,7 +11,7 @@
 # partnership. Represents the apex of enclave commercial integration.
 # =============================================================================
 em_grand_commercial_network_modifier = {
-	icon = "GFX_modifier_trade_value_add"  # TODO: verify icon key
+	icon = "gfx/interface/icons/modifiers/mod_country_trade_fee.dds"
 
 	country_trade_fee = -0.10
 	empire_size_mult = -0.05

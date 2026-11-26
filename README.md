@@ -163,8 +163,8 @@ Each enclave provides two pieces of content: a **starbase building** for traditi
 
 | Requirement | Content |
 |---|---|
-| Base Stellaris 4.x | All buildings |
-| Overlord DLC | All waystation modules |
+| Base Stellaris 4.6 | All buildings |
+| Nomads DLC | All waystation modules |
 | Leviathans DLC | Curator and Artisan content |
 | MegaCorp DLC | Caravaneer content, Grand Commercial Network |
 

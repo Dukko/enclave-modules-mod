@@ -28,6 +28,7 @@
 em_curator_archive = {
 	icon = "GFX_em_curator_icon"
 	construction_days = 360
+	category = sm_enclave_cat
 
 	empire_limit = 1
 
@@ -87,10 +88,7 @@ em_curator_archive = {
 		modifier = {
 			factor = 3
 			owner = {
-				OR = {
-					has_ethic = ethic_materialist
-					has_ethic = ethic_fanatic_materialist
-				}
+				is_materialist = yes
 			}
 		}
 		modifier = {
@@ -118,6 +116,7 @@ em_curator_archive = {
 em_artisan_stage = {
 	icon = "GFX_em_artisan_icon"
 	construction_days = 360
+	category = sm_enclave_cat
 
 	empire_limit = 1
 
@@ -178,10 +177,7 @@ em_artisan_stage = {
 	triggered_country_modifier = {
 		potential = {
 			owner = {
-				OR = {
-					has_ethic = ethic_spiritualist
-					has_ethic = ethic_fanatic_spiritualist
-				}
+				is_spiritualist = yes
 			}
 		}
 		planet_jobs_unity_produces_mult = 0.05
@@ -193,10 +189,7 @@ em_artisan_stage = {
 		modifier = {
 			factor = 2
 			owner = {
-				OR = {
-					has_ethic = ethic_spiritualist
-					has_ethic = ethic_fanatic_spiritualist
-				}
+				is_spiritualist = yes
 			}
 		}
 		modifier = {
@@ -220,6 +213,7 @@ em_artisan_stage = {
 em_numistic_exchange = {
 	icon = "GFX_em_numistic_icon"
 	construction_days = 360
+	category = sm_enclave_cat
 
 	empire_limit = 1
 

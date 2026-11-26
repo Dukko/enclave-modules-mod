@@ -21,7 +21,7 @@ Adds starbase buildings and waystation modules for the enclaves that never got t
 Hold all three Trader Compact partnerships [i]and[/i] the Caravaneer partnership and the four commercial enclaves will propose a unified economic framework. One-time permanent bonus: 1000 energy + 200 alloys + rare resources, plus empire-wide -10% trade fee, -5% empire size, -3% ship upkeep. [i]Requires MegaCorp DLC.[/i]
 
 [h2]Compatibility[/h2]
-[b]Overlord[/b] DLC required for waystation modules. [b]Leviathans[/b] and [b]MegaCorp[/b] DLC for respective content. Does not overwrite any vanilla files.
+[b]Nomads[/b] DLC required for waystation modules. [b]Leviathans[/b] and [b]MegaCorp[/b] DLC for respective content. Does not overwrite any vanilla files.
 
 [h2]Notes[/h2]
 Feedback and bug reports welcome.

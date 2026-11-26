@@ -114,7 +114,7 @@ country_event = {
 # ============================================================================
 # em_enclave.6 — NUMISTIC ORDER PROPOSAL
 # Fires when the Numistic Order has opinion >= 50.
-# Requires MegaCorp DLC (has_dlc = "MegaCorp").
+# Requires MegaCorp DLC (has_megacorp_dlc).
 # ============================================================================
 country_event = {
 	id = em_enclave.6
@@ -128,7 +128,7 @@ country_event = {
 		is_country_type = default
 		is_homicidal = no
 		is_gestalt = no
-		has_dlc = "MegaCorp"
+		has_megacorp_dlc = yes
 		NOT = { has_country_flag = em_numistic_partnership }
 		NOT = { has_country_flag = em_numistic_declined }
 		NOT = { has_country_flag = em_numistic_cooldown }
@@ -299,7 +299,7 @@ country_event = {
 		is_country_type = default
 		is_homicidal = no
 		is_gestalt = no
-		has_dlc = "MegaCorp"
+		has_megacorp_dlc = yes
 		# Must have all four partnerships
 		has_country_flag = em_xuracorp_partnership
 		has_country_flag = em_riggan_partnership

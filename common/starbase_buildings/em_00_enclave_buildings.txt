@@ -23,6 +23,7 @@
 em_shroud_conduit = {
 	icon = "GFX_em_shroudwalker_icon"
 	construction_days = 360
+	category = sm_enclave_cat
 
 	empire_limit = 1
 
@@ -101,10 +102,7 @@ em_shroud_conduit = {
 			trigger = {
 				exists = owner
 				owner = {
-					OR = {
-						has_ethic = ethic_spiritualist
-						has_ethic = ethic_fanatic_spiritualist
-					}
+					is_spiritualist = yes
 				}
 			}
 			unity = 3
@@ -134,10 +132,7 @@ em_shroud_conduit = {
 	triggered_country_modifier = {
 		potential = {
 			owner = {
-				OR = {
-					has_ethic = ethic_spiritualist
-					has_ethic = ethic_fanatic_spiritualist
-				}
+				is_spiritualist = yes
 			}
 		}
 		tradition_cost_mult = -0.03
@@ -171,10 +166,7 @@ em_shroud_conduit = {
 		modifier = {
 			factor = 2
 			owner = {
-				OR = {
-					has_ethic = ethic_spiritualist
-					has_ethic = ethic_fanatic_spiritualist
-				}
+				is_spiritualist = yes
 			}
 		}
 		modifier = {
@@ -202,6 +194,7 @@ em_shroud_conduit = {
 em_warden_vigil = {
 	icon = "GFX_em_mindwarden_icon"
 	construction_days = 360
+	category = sm_enclave_cat
 
 	empire_limit = 1
 
@@ -240,10 +233,7 @@ em_warden_vigil = {
 			trigger = {
 				exists = owner
 				owner = {
-					NOR = {
-						has_ethic = ethic_militarist
-						has_ethic = ethic_fanatic_militarist
-					}
+					is_militarist = no
 				}
 			}
 			physics_research = 5
@@ -265,10 +255,7 @@ em_warden_vigil = {
 	triggered_country_modifier = {
 		potential = {
 			owner = {
-				OR = {
-					has_ethic = ethic_militarist
-					has_ethic = ethic_fanatic_militarist
-				}
+				is_militarist = yes
 			}
 		}
 		army_damage_mult = 0.10
@@ -300,10 +287,7 @@ em_warden_vigil = {
 		modifier = {
 			factor = 2
 			owner = {
-				OR = {
-					has_ethic = ethic_militarist
-					has_ethic = ethic_fanatic_militarist
-				}
+				is_militarist = yes
 			}
 		}
 		modifier = {
@@ -336,6 +320,7 @@ em_warden_vigil = {
 em_xuracorp_gas_terminal = {
 	icon = "GFX_em_xuracorp_icon"
 	construction_days = 360
+	category = sm_enclave_cat
 
 	empire_limit = 1
 
@@ -402,6 +387,7 @@ em_xuracorp_gas_terminal = {
 em_riggan_mote_hub = {
 	icon = "GFX_em_riggan_icon"
 	construction_days = 360
+	category = sm_enclave_cat
 
 	empire_limit = 1
 
@@ -468,6 +454,7 @@ em_riggan_mote_hub = {
 em_muutagan_crystal_atelier = {
 	icon = "GFX_em_muutagan_icon"
 	construction_days = 360
+	category = sm_enclave_cat
 
 	empire_limit = 1
 
